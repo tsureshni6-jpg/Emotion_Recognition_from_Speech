@@ -1,4 +1,4 @@
-# CodeAlpha – Emotion Recognition from Speech
+# Emotion Recognition from Speech
 
 A machine-learning project that estimates emotion labels from speech audio. It extracts MFCC (Mel-Frequency Cepstral Coefficient) features using Librosa, trains classifiers with Scikit-learn, and provides a Flask web interface.
 
