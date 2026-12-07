@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.py[cod]
+uploads/
+data/raw/
+data/processed/
+models/*.joblib
+models/*.json
+.env
